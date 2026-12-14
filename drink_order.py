@@ -13,7 +13,7 @@ def read_positive_int(prompt):
 
 def calculate_order(price, quantity, delivery):
     total = price * quantity
-    discount = 20 if total >= 200 else 0
+    discount = 20 if total > 200 else 0
     delivery_fee = 30 if delivery else 0
     payable = total - discount + delivery_fee
     return total, discount, delivery_fee, payable
